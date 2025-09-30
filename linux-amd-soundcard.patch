@@ -1,0 +1,10 @@
+*** a/sound/soc/amd/yc/acp6x-mach.c
+--- b/sound/soc/amd/yc/acp6x-mach.c
+@@ -663,0 +663,7 @@
++	{
++		.driver_data = &acp6x_card,
++		.matches = {
++			DMI_MATCH(DMI_BOARD_VENDOR, "HONOR"),
++			DMI_MATCH(DMI_PRODUCT_NAME, "GOH-X"),
++		}
++	},

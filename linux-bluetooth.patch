@@ -1,0 +1,5 @@
+*** a/drivers/bluetooth/btusb.c
+--- b/drivers/bluetooth/btusb.c
+@@ -622,0 +622,2 @@
++	{ USB_DEVICE(0x0489, 0xe158), .driver_info = BTUSB_MEDIATEK |
++						     BTUSB_WIDEBAND_SPEECH },
